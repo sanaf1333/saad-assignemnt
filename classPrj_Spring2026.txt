@@ -1,0 +1,73 @@
+--- PAGE 1 ---
+COMP 301 C 
+1 
+ 
+FORMAN CHRISTIAN COLLEGE 
+(A CHARTERED UNIVERSITY) 
+OPERATING SYSTEM 
+CLASS PROJECT  
+ 
+It’s an open books and open notes and open Internet (AI tools) task. This instrument can be 
+completed in groups. A maximum of two students is allowed in a group. Groups must be 
+formed within the section. Students from different sections of this course cannot create a 
+group. You CANNOT share your code with any other group. Any such attempt will result in a 
+ZERO grade in this instrument. 
+Grading Criteria 
+Note that report marks are inclusive in each component. You will submit one document as your 
+report with two sections describing each task. 
+Important: You need to submit a well-formed and well written report for this project. The report should 
+carry following sections: 
+▪ Introduction about the problem in hand. 
+▪ Start early. NO additional time in any case whatsoever will be granted. 
+▪ No need to write the code in your report. 
+▪ Your code as well as the report files will be checked for plagiarism on Turnitin. All those groups who 
+will have a similarity index larger than 20% will be awarded ZERO in this assessment.  
+Hard Deadline: Submit your code files and soft copy of your report on Moodle course page on or 
+before 11:59 pm Sunday, May 24, 2026. The hard copy of the project MUST be submitted during the 
+next class session. 
+Make sure to create a zip file of your submission and give it a name using given format: 
+ COMP301_<Student_ names>_classProject_Sp26 
+For example, COMP301_Abc-Xyz_classProject_Sp26 
+Submissions through email will NOT be considered for grading.  
+Each code file should carry following information in the beginning: 
+Group members names:  
+Roll Numbers:  
+Session: Spring 2026 
+Section: C 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- PAGE 2 ---
+COMP 301 C 
+2 
+ 
+Task [100 Marks] 
+ 
+In this project, students will design, develop, and demonstrate a GUI-based Operating System 
+Scheduler Simulator in Python. The application should implement five fundamental CPU scheduling 
+algorithms:  
+• First-Come-First-Served (FCFS) 
+• Shortest Job First (SJF) 
+• Shortest Remaining Time First (SRTF) 
+• Priority Scheduling 
+• Round Robin (RR).  
+The final product will serve as an educational tool to visualize and compare CPU scheduling 
+algorithms in real-time. 
+I am leaving the design of GUI on your fine sense of aesthetics. 
+Given is a link for your reference where you can find a similar simulation of SJF with Tkinter on Python 
+https://www.linkedin.com/posts/hanin-tawfek_project-cpu-scheduling-simulator-activity-
+7342649688103272448-y7it 
+ 
+You can get help to create GUI in Python from the following link (you can find dozens of similar other 
+links on the Internet. This is just a sample) 
+https://realpython.com/pysimplegui-python/ 
+ 
+ 
+Marks for this project a totally based on  
+• User friendly design of your GUI 
+• Whether you have implemented all the five algorithms 
+• How well your simulation can be used as an educational tool. 
